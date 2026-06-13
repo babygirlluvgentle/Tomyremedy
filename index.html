@@ -1,0 +1,64 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>คลังของเหมียวน้องพลอย</title>
+  <style>
+    body {
+      background-color: #9999CC;
+      color: #E6E6FA;
+      font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+      text-align: center;
+      padding-top: 50px;
+    }
+    button {
+      background-color: #CC99CC;
+      color: #666699;
+      border: 2px solid #CCCCFF;
+      border-radius: 20px;
+      padding: 10px 20px;
+      font-size: 16px;
+      cursor: pointer;
+      transition: 0.3s;
+    }
+    button:hover {
+      background-color: #FFCCCC;
+      transform: scale(1.1);
+    }
+   #main-content {
+      display: none;
+    }
+  </style>
+</head>
+<body>
+  <script>
+    const secretPassword = "1604";
+    let userPassword = prompt("กระซิบคำใบ้: วันครบรอบ 4 ตัวค่ะ");
+    
+    if (userPassword === secretPassword) {
+      window.onload = function() {
+        document.getElementById("main-content").style.display = "block";
+      };
+    } else {
+      alert("❌ รหัสผ่านไม่ถูกต้อง! ไม่ได้รับอนุญาตให้เข้านะคะ");
+      window.location.href = "https://www.google.com";
+    }
+  </script>
+
+  <div id="main-content">
+    <h1>ยินดีต้อนรับเข้าสู่โซนของเหมียวน้องพลอย!</h1>
+    <h2>เห็นข้างล่างนี่ไหม</h2>
+    
+    <h3>จดหมายจากน้องพลอย</h3>
+    <a href="read.html">
+      <button class="letter-btn">จิ้มๆ</button>
+    </a>
+    
+    <h3>ไม่บอกหรอก แบร่</h3>
+    <a href="read1.html">
+      <button class="letter-btn">จึ้กๆ</button>
+    </a>
+ </div>
+</body>
+</html>

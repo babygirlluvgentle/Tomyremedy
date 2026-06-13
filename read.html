@@ -1,0 +1,166 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>จดหมายรักจากน้องพลอยค่ะ</title>
+  <style>
+    body {
+      background-color: #FFE5EC;
+      font-family: "Segoe UI", Tahoma, Geneva, Verdana, sans-serif;
+      display: flex;
+      flex-direction: column;
+      align-items: center;
+      justify-content: center;
+      min-height: 100vh;
+      margin: 0;
+      overflow-x: hidden;
+    }
+    .instruction {
+      font-size: 24px;
+      color: #FB6F92;
+      font-weight: bold;
+      margin-bottom: 50px;
+      text-shadow: 1px 1px 2px white;
+      animation: bounce 1.5s infinite;
+    }
+    @keyframes bounce {
+      0%, 100% { transform: translateY(0); }
+      50% { transform: translateY(-10px); }
+    }
+    .envelope-wrapper {
+      position: relative;
+      cursor: pointer;
+    }
+    .envelope {
+      position: relative;
+      width: 280px;
+      height: 180px;
+      background-color: #F1A7BE;
+      border-radius: 0 0 10px 10px;
+      box-shadow: 0 4px 20px rgba(0, 0, 0, 0.15);
+    }
+    .envelope::before {
+      content: '';
+      position: absolute;
+      top: 0;
+      z-index: 3;
+      border-left: 140px solid transparent;
+      border-right: 140px solid transparent;
+      border-top: 100px solid #F4B2BC;
+      transform-origin: top;
+      transition: transform 0.4s ease, z-index 0.2s ease;
+    }
+    .envelope-wrapper.open .envelope::before {
+      transform: rotateX(180deg);
+      z-index: 1; /* ปรับ z-index ลงเพื่อให้ตัวจดหมายลอยเด่นขึ้นมา */
+    }
+    .envelope::after {
+      content: '';
+      position: absolute;
+      bottom: 0;
+      z-index: 2;
+      width: 0;
+      height: 0;
+      border-left: 140px solid #EE9CA9;
+      border-right: 140px solid #EE9CA9;
+      border-bottom: 90px solid #E58C9A;
+      border-top: 90px solid transparent;
+      border-radius: 0 0 10px 10px;
+    }
+    .letter {
+      position: absolute;
+      bottom: 5px;
+      left: 15px;
+      width: 250px;
+      height: 160px;
+      background-color: #FFFFFF;
+      border-radius: 5px;
+      z-index: 1;
+      padding: 15px;
+      box-sizing: border-box;
+      transition: transform 0.4s ease, height 0.4s ease;
+      box-shadow: 0 0 10px rgba(0, 0, 0, 0.05);
+      overflow-y: auto;
+    }
+    .envelope-wrapper.open .letter {
+      transform: translateY(-100px);
+      height: 220px;
+      z-index: 4;
+    }
+    .bokeh {
+      position: fixed;
+      bottom: -50px;
+      background-color: rgba(255, 255, 255, 0.6);
+      border-radius: 50%;
+      pointer-events: none;
+      z-index: 0;
+      filter: blur(4px);
+      animation: floatUp 8s linear infinite;
+    }
+    @keyframes floatUp {
+      0% {
+        transform: translateY(0) scale(1);
+        opacity: 0;
+      }
+      10% {
+        opacity: 1;
+      }
+      90% {
+        opacity: 0.8;
+      }
+      100% {
+        transform: translateY(-110vh) translateX(50px) scale(1.2);
+        opacity: 0;
+      }
+    }
+  </style>
+</head>
+<body>
+
+  <div class="instruction">คลิกที่จดหมายโลด</div>
+  
+  <div class="envelope-wrapper" onclick="toggleEnvelope()">
+    <div class="envelope">
+      <div class="letter">
+        <p><b>ถึงคุณยาใจ</b></p>
+        <hr style="border:0;border-top:1px dashed #FB6F92;margin:10px 0;">
+        <p>เย้ ยินดีต้อนรับเข้าสู่จดหมายรักนี้นะคะ<br><br>
+          สุขสันต์วันครบรอบนะคะ เดือนนี้เป็นครบรอบเดือนที่2แล้ว ดีใจไหมคะ<br><br>
+          เราน่ะนะ รู้สึกเหมือนว่ามันยาวนานมากเลยค่ะ เต็มไปด้วยความทรงจำมากมายเลย วันครบรอบเดือนนี้แม้พวกเราไม่ได้เจอกันมันน่าเสียดายนะคะ แต่ก็ช่วยไม่ได้ เราจะบอกผ่านจดหมายฉบับนี้เอง<br><br>
+          ขอบคุณนะคะที่คุณยังอยู่ตรงนี้ไม่หนีหายไปไหน แม้ในเวลาที่เราเป็นบ้าดูไม่น่ารัก;-;<br><br>
+ขอบคุณที่ยังใจเย็นและให้เกียรติเราเสมอ เรามีความสุขและมีรอยยิ้มเสมอเลยค่ะเวลาคุยกับคุณ เราอาจจะชวนคุยไม่ค่อยเก่ง <br><br>
+บางครั้งบางวันคุณอาจจะไม่มีเวลาให้เรามากมายแต่ขอบคุณที่ยังเลือกอยู่ตรงนี้กับเรา ขอบคุณที่แบ่งเวลามาให้นะคะ<br><br>
+เราอยากให้คุณไม่เหนื่อยจนเกินไป กินข้าวอิ่มขนมอร่อย นอนหลับสบาย เจอเรื่องดีๆและมีรอยยิ้มที่น่ารักสดใสแบบที่เราเห็นเสมอในทุกวัน<br><br>
+ถ้าคุณเหนื่อยเมื่อไหร่ก็ให้นึกถึงเรานะคะเราจะคอยให้กำลังใจคอยซัพพอร์ตคุณจากตรงนี้เอง เพราะเราจะเป็นแฟนที่น่ารักและเข้าใจคุณมากที่สุดไงโลกเอง~<br><br>
+อยากจะบอกว่าเราคิดถึงคุณเสมอเลยรักคุณมากขึ้นทุกวันด้วย แม้เราจะเพิ่งจะนัดเจอกันไม่นานมานี้แต่ว่าเหมือนไม่ได้เจอกันมานานแล้ว<br><br>
+ระหว่างนั้นกว่าที่พวกเราจะได้เจอกันอีกเราจะคอยสร้างรอยยิ้มให้คุณในแชทเองค่ะแม้มันจะไม่ได้มากมายอะไร <br><br>
+เราตั้งตารอวันที่นัดเจอกันอีกนะคะ<br><br>
+เรารักคุณสงกรานต์คนนี้ที่สุดในดวงใจเลย<3
+        </p>
+      </div>
+    </div> </div> <script>
+    function toggleEnvelope() {
+      document.querySelector('.envelope-wrapper').classList.toggle('open');
+    }
+
+    function createBokeh() {
+      const bokeh = document.createElement('div');
+      bokeh.classList.add('bokeh');
+      bokeh.style.left = Math.random() * 100 + 'vw';
+      const size = Math.random() * 35 + 10;
+      bokeh.style.width = size + 'px';
+      bokeh.style.height = size + 'px';
+
+      const color = ['rgba(255,255,255,0.6)', 'rgba(255,194,209,0.5)', 'rgba(255,243,217,0.6)'];
+      bokeh.style.backgroundColor = color[Math.floor(Math.random() * color.length)];
+      bokeh.style.animationDuration = Math.random() * 5 + 6 + 's';
+
+      document.body.appendChild(bokeh);
+      setTimeout(() => { bokeh.remove(); }, 11000);
+    }
+    
+    setInterval(createBokeh, 400);
+  </script>
+</body>
+</html>

@@ -1,0 +1,247 @@
+<!DOCTYPE html>
+<html lang="th">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>ความรู้สึกของเหมียวน้องพลอย</title>
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+<link href="https://fonts.googleapis.com/css2?family=Itim&family=Prompt:ital,wght@0,100;0,200;0,300;0,400;0,500;0,600;0,700;0,800;0,900;1,100;1,200;1,300;1,400;1,500;1,600;1,700;1,800;1,900&display=swap" rel="stylesheet">
+<style>
+body{
+background-color:#FFE5EC;
+font-family:'Itim',cursive,sans-serif;
+display:flex;
+flex-direction:column;
+align-items:center;
+justify-content:center;
+min-height:100vh;
+margin:0;
+padding:20px;
+box-sizing:border-box;
+}
+.diary-notebook{
+background-color:#FFFDF6;
+max-width:550px;
+width:100%;
+padding:40px 30px;
+border-radius:15px;
+box-shadow:5px 10px 25px rgba(0,0,0,0.08);
+border-left:15px solid #FB6F92;
+position:relative;
+z-index:999;
+}
+.diary-notebook h1{
+color:#FB6F92;
+font-size:32px;
+margin-top:0;
+margin-bottom:5px;
+text-align:center;
+}
+.subtitle{
+color:#999;
+font-size:16px;
+margin-bottom:35px;
+text-align:center;
+}
+.diary-lines{
+  color:#4A3728;
+  font-size:20px;
+  line-height:40px;
+  text-align:left;
+  white-space:pre-line;
+  margin-bottom:40px;
+  padding:0 10px;
+  background-image:linear-gradient(#FFC2D1 1px, transparent 1px);
+  background-size:100% 40px;
+  background-position-y: 8px;
+}
+.diary-lines p{
+  margin-bottom:15px;
+  text-indent:20px;
+}
+.back-btn-wrapper:hover{
+background-color:#FFC2D1;
+color:#FB6F92;
+transform:scale(1.05);
+}
+.bokeh{
+position:fixed;
+bottom:-50px;
+border-radius:50%;
+pointer-events:none;
+z-index:1000;
+filter:blur(5px);
+animation:floatUp 9s linear infinite;
+}
+@keyframes floatUp{
+  0%{
+    transform:translateY(0) scale(1);
+    opacity:0;
+  }
+  10%{opacity:0.7;}
+  100%{
+    transform:translateY(-120vh) translateX(30px) scale(1.3);
+    opacity:0;
+  }
+}
+.back-btn-wrapper, .back-btn {
+  background-color:#FB6F92;
+  color:white;
+  padding:10px 30px;
+  font-size:18px;
+  border-radius:20px;
+  cursor:pointer;
+  transition:all 0.3s ease;
+  text-decoration:none;
+  display:inline-block;
+  box-shadow:0 4px 6px rgba(251,111,146,0.2);
+  border: none;
+  font-family: 'Itim', cursive, sans-serif;
+}
+
+.back-btn-wrapper:hover, .back-btn:hover {
+  background-color:#FFC2D1;
+  color:#FB6F92;
+  transform:scale(1.05);
+}
+.page {
+  display:none;
+  opacity:0;
+  transform:translateX(20px);
+  transition: all 0.4s ease;
+}
+.page.active{
+  display:block;
+  opacity:1;
+  transform:translateX(0);
+}
+</style>
+</head>
+<body>
+<div class="diary-notebook">
+<h1>บันทึกลับของเหมียวน้องพลอย</h1>
+<div class="subtitle">อยากให้คุณได้รู้จริงๆนะ</div>
+<div class="page active">
+<div class="diary-lines">
+<p>ก๊อกๆๆ มีข้อความจากเหมียวน้องพลอยมาส่งกั๊บ!</p>
+<p>เริ่มแรกเลย เราอยากให้คุณรู้ว่าเรารู้สึกโชคดีแค่ไหนเราไม่กล้าพูดตรงๆจากปากเพราะว่าเขิน พ่นออกมาแต่ละประโยคมันอาจจะน้อยไปเลยเมื่อเทียบกับสิ่งที่อยู่ในใจเราจริงๆ</p>
+<p>เราไม่เก่งหรอกคำพูดสวยหรูหรือถ้อยคำหวานซึ้งแต่เราจะเรียบเรียงมันออกมานะคะ...</p>
+</div>
+</div>
+<div class="page">
+<div class="diary-lines">
+<p>แต่แรกเริ่มเดิมทีเลยเราไม่เคยคิดจะเปิดใจให้ใครซักคนมาก่อน เพราะเราชินกับการอยู่คนเดียว ไม่มีเพื่อนไม่มีแฟนก็อยู่ได้สบายมาก ไม่ค่อยเล่นโซเชียลไม่ค่อยอยากไปไหนหรือคุยกับใครเท่าไหร่ อยู่ในโลกเล็กๆกรอบเล็กๆที่เราสร้างขึ้นมาเท่านั้น</p>
+<p>จนกระทั่งวันหนึ่งเราได้รู้จักคุณได้ชอบคุณ ความรักก่อตัวขึ้นในใจอย่างช้าๆ คุณไม่เหมือนคนไหนที่เราเคยเจอ ไอ้คนนี้มันอะไรกันวะไม่กี่วันก็ทำให้เราตกหลุมรักอย่างง่ายดาย</p>
+<p>และคุณค่อยๆเข้ามาเปลี่ยนโลกของเราทีละนิดอย่างช้าๆอะไรที่เราไม่เคยทำก็ได้ทำ โดยที่เราไม่เคยฝืนตัวเองแม้แต่น้อย</p>
+</div>
+</div>
+<div class="page">
+<div class="diary-lines">
+<p>คุณเป็นคนที่ให้เกียรติเรายิ่งกว่าใครทั้งนั้นถามความสบายใจของเราเสมอ หรือตอนที่เจอกันคุณก็เทคแคร์ใส่ใจกัน ทั้งจังหวะที่ช่วยถือของ จังหวะที่ผูกเชือกรองเท้า หรือจังหวะที่เตือนเรื่องตากฝนกลับบ้านหรือการข้ามถนน เราค่อนข้างแปลกใจและรู้สึกบางอย่างในใจ'เราถูกปฏิบัติอย่างดีแบบนี้ได้ด้วยหรอ ผู้ชายแบบนี้มีอยู่จริงงั้นหรอ'</p>
+<p>แล้วยิ่งเรารู้จักคุณมากเท่าไหร่ก็ยิ่งตกหลุมรักและรู้สึกโชคดีมากเท่านั้นแต่ในขณะเดียวกันก็รู้สึกว่าเราคู่ควรกับคุณจริงหรอ คุณทั้งร้องเพลงเพราะ วาดรูปก็สวย หน้าตาก็ดี ขยันทำงาน เล่นเกมก็เก่ง ในช่องยูทูปของคุณเต็มไปด้วยแฟนคลับ คุณทำอาหารก็ได้ด้วย แถมมารู้ว่าคุณเขียนโค้ดก็ได้ เล่นกีต้าร์ก็เป็น ในขณะที่เราแทบทำอะไรไม่ได้เลย</p>
+<p>แต่ไม่ต้องห่วงหรอกนะคะ เราไม่ด้อยค่าตัวเองหรอกเรารู้ว่าคนเรามีสิ่งที่ถนัดไม่เหมือนกันซึ่งแม้ตอนนี้เราจะไม่รู้ก็ตาม</p>
+</div>
+</div>
+<div class="page">
+<div class="diary-lines">
+<p>ตั้งแต่คบกันกับคุณเรารู้สึกเหมือนตัวเองโตขึ้นด้วยค่ะ ที่ผ่านมาทุกๆครั้งเราคิดว่าตัวเองโตขึ้นได้แค่จากความเจ็บปวดแต่ว่าการได้รักคุณก็ทำให้เราโตขึ้นเหมือนกัน</p>
+<p>เราชอบเสียงของคุณไม่ว่าจะเสียงพูดหรือเสียงร้องเพลง ไม่ว่าจะเพราะหรือเพี้ยนเราก็ชอบ ชอบรอยยิ้มของคุณ อาจจะไม่ใช่รอยยิ้มฉีกกว้างแต่เห็นแล้วมันดูสดใสและอบอุ่นใจในโลกของเรามากคุณเหมาะกับรอยยิ้มที่สุดเลย</p>
+<p>ไม่เพียงเท่านั้น คุณอาจจะไม่ชอบหุ่นของตัวเอง อาจจะมีข้อเสียในตัวเองที่คุณไม่ชอบ คุณอาจจะมีมุมที่ไม่มั่นใจบ้าง แต่เราจะชอบให้เองค่ะ อย่างที่เราเคยพูดไว้ว่าเราจะโอบกอดมันไว้เองและเรื่องที่คุณอาจจะรู้หรือไม่เคยรู้ก็ตามแต่เราไม่เคยรังเกียจสิ่งที่ออกจากปากหรือการกระทำของคุณเลยแม้แต่อย่างเดียว</p>
+</div>
+</div>
+<div class="page">
+<div class="diary-lines">
+<p>และอยากให้คุณรู้ว่าตั้งแต่ได้รักคุณเรามีความสุขมาก อาจจะพูดเร็วไปซักนิดแต่ว่านี่คือใจจริงของเราในเวลา2เดือนนี้ว่า เราไม่เคยเสียใจเลยที่เลือกคุณ ต่อให้ย้อนเวลากลับไปเราก็จะเลือกคุณ</p>
+<p>การมีคุณเข้ามาทำให้เรารู้จักคำว่ารัก คิดถึง อิจฉา อยากเจอ ตอนนี้เราลืมไปหมดแล้วการอยู่คนเดียวโดยไม่มีคุณเป็นยังไง ซึ่งมันดีแล้วเพราะเรายินดีมีคุณอยู่ในทุกช่วงเวลา</p>
+<p>แล้วคุณล่ะคะคิดยังไง คุณอาจจะยังไม่ได้อ่านจดหมายข่าวจากเหมียวอาโอะแต่ไม่เป็นไรค่ะเพราะสิ่งที่เราจะทำมันไม่ได้เปลี่ยนไปเลย</p>
+</div>
+</div>
+<div class="page">
+<div class="diary-lines">
+<p>เรารู้ว่าคุณรักและถนอมจิตใจเรามากซึ่งเราสุขใจเหลือเกิน เราก็ไม่รู้ว่าเราดีพอหรือยัง คู่ควรกับคุณไหม หรือรักคุณได้ดีพอหรือเปล่า เราอาจจะมีมุมที่ไม่มั่นใจบ้างแต่เราเชื่อมั่นในตัวคุณค่ะ นี่ คุณสัมผัสถึงความรักเราแล้วหรือยัง</p>
+<p>เราอาจจะไม่ตรงสเปคของคุณเท่าไหร่แต่อยากจะทำให้คุณภูมิใจที่มีเราเป็นแฟน และไม่เสียใจที่เลือกเรานะคะ เราจะเป็นแฟนที่น่ารักและเข้าใจที่สุดในโลก ไม่เพียงแต่เท่านั้น จะเป็นเซฟโซนพื้นที่ปลอดภัยที่ไม่ว่าเมื่อไหร่คุณก็มาพักเหนื่อยได้</p>
+</div>
+</div>
+<div class="page">
+<div class="diary-lines">
+<p>ให้ตายสิ ผู้ชายคนนี้ชอบทำให้เขินอยู่เรื่อย เรามักจะพึมพำแบบนี้แต่มันคือคำชมนะคะ</p>
+<p>เราไม่รู้เราพูดมากไปไหม แต่อยากให้คุณรู้เหมือนกันว่าเราก็ชอบความสัมพันธ์ธรรมดาที่เรื่อยๆแบบนี้เหมือนกันค่ะ เป็นความธรรมดาที่ไม่จืดชืดและมีสีสันพอตัว แต่อบอุ่นใจสบายไม่วุ่นวายหวือหวาอะไร แล้วเราก็อยากให้มันปกติสุขแบบนี้ไปเรื่อยๆเลย</p>
+<p>ขอบคุณนะคะที่เข้าใจเราและความไม่เมคเซ้นส์ของแม่เรา ขอบคุณที่ยังเลือกเราในทุกๆวันแม้เราจะให้ทุกอย่างที่คุณต้องการไม่ได้ ขอบคุณที่ยังใจดีกับเรายิ้มและหัวเราะให้เราในวันที่โลกไม่ใจดีกับเรา คุณน่ะแม้ไม่ใช่สเปคในอุดมคติที่ตั้งไว้แต่เป็นสเปคที่เราจะเลือกและเป็นหนึ่งเดียวด้วย</p>
+<p>ไม่รู้ว่ามีใครเคยพูดไหมหรือเบื่อที่จะฟังหรือเปล่า แต่คุณน่ะเก่งที่สุดเลย จริงๆนะคะ เราเคารพนับถือใจคุณมากๆเลย ขอบคุณที่เหนื่อยในทุกๆวัน ทำงานแทบไม่ได้พักจนวงจรชีวิตรวนแต่ยังมีเวลามาแบ่งเราด้วย เก่งที่สุดในสามโลกเลย และขอบคุณนะคะที่จะพยายามต่อไป</p>
+</div>
+</div>
+<div class="page">
+<div class="diary-lines">
+<p>สุดท้ายนี้จากผู้หญิงที่มืดมนคนหนึ่งอยากบอกว่า อควาเรียม สวนสัตว์ สวนสนุก งานหนังสือ หรือร้านมังงะ และที่อื่นๆที่คุณอยากไป เราตั้งตารอที่จะไปด้วยกันกับคุณนะคะ การ์ดโปเกม่อนการ์ดเกมอื่นๆรวมถึงเกมกระดานก็ตั้งตารอที่จะเล่นด้วยกันกับคุณนะ</p>
+<p>นิทานรักส่วนใหญ่ในโลกนี้มักปิดฉากด้วยตัวละครเอกชายและหญิงได้รักกันและใช้ชีวิตร่วมกันอย่างมีความสุข แต่ถ้าหากนั่นเป็นเพียงแค่จุดเริ่มต้นเล่า มันจะเดินต่อไปในทิศทางไหน ส่วนฉันก็เช่นกันการที่พวกเราได้มาพานพบราวกับโชคชะตาและรักกันนี้มันยังไม่ใช่บทปิดฉาก แต่เป็นเพียงปฐมบทเท่านั้น และฉันหวังว่าฉันจะวาดเขียนเส้นทางของมันไปด้วยกันกับคุณ เส้นทางข้างหน้าอาจไม่สวยหรูดุจเทพนิยายแต่จะมีคำว่าพวกเราอยู่ที่ปลายทางนั้น และถ้าหากรักของฉันและคุณเปรียบดั่งนิทาน ฉันขอให้ชื่อว่า นิทานนับอนันต์ </p>
+<p>ไม่ทราบว่าคุณพร้อมจะเดินเรื่องต่อไปกับฉันหรือไม่ เจนเทิลแมน</p>
+<p>ขอบคุณที่ตั้งใจรักนะคะเราเองก็จะตั้งใจรักและถนอมความรักนี้ให้ดีที่สุดเลย</p>
+<p>P.S I Love You</p>
+</div>
+</div>
+ <div style="display:flex; gap:15px; justify-content:center; margin-top:20px;">
+  <button onclick="prevPage()" class="back-btn">ย้อนกลับ</button>
+  <button id="next-btn" class="back-btn-wrapper" onclick="nextPage()">หน้าต่อไป</button>
+  <a id="home-btn" href="index.html" class="back-btn" style="display:none;">กลับไปหน้าแรก</a>
+</div>
+<script>
+let currentPage = 0;
+const pages = document.querySelectorAll(".page");
+function updateButtons(){
+  const prevBtn = document.querySelector(".back-btn");
+  if(currentPage === 0){
+    prevBtn.style.display = "none";
+  } else {
+    prevBtn.style.display = "inline-block";
+  }
+  if(currentPage === pages.length - 1){
+    document.getElementById("next-btn").style.display = "none";
+    document.getElementById("home-btn").style.display = "inline-block";
+  } else {
+    document.getElementById("next-btn").style.display = "inline-block";
+    document.getElementById("home-btn").style.display = "none";
+  }
+}
+
+function nextPage(){
+  if(currentPage === pages.length - 1) return;
+
+  pages[currentPage].classList.remove("active");
+  currentPage++;
+  pages[currentPage].classList.add("active");
+
+  updateButtons();
+}
+function createBokeh(){
+    const bokeh = document.createElement('div');
+    bokeh.classList.add('bokeh');
+    bokeh.style.left = Math.random() * 100 + 'vw';
+    const size = Math.random() * 40 + 10;
+    bokeh.style.width = size + 'px';
+    bokeh.style.height = size + 'px';
+    
+    const colors = [
+  'rgba(255, 255, 255, 0.9)',
+  'rgba(255, 194, 209, 0.8)',
+  'rgba(255, 243, 217, 0.9)'
+];
+    bokeh.style.backgroundColor = colors[Math.floor(Math.random() * colors.length)];
+    bokeh.style.animationDuration = Math.random() * 4 + 7 + 's';
+
+    document.body.appendChild(bokeh);
+    setTimeout(() => { bokeh.remove(); }, 11000);
+}
+setInterval(createBokeh, 450);
+function prevPage(){
+  if(currentPage === 0) return;
+
+  pages[currentPage].classList.remove("active");
+  currentPage--;
+  pages[currentPage].classList.add("active");
+
+  updateButtons();
+}
+</script>
+</body>
+</html>
